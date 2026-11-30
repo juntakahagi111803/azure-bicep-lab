@@ -1,0 +1,20 @@
+name: Validate Bicep
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Bicep
+        uses: azure/setup-bicep@v2
+
+      - name: Build Bicep
+        run: bicep build main.bicep
