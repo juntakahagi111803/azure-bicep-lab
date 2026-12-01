@@ -30,3 +30,9 @@ jobs:
 
       - name: Validate Bicep
         run: az bicep build --file main.bicep
+
+      - name: What If
+        run: |
+          az deployment group what-if \
+            --resource-group rg-bicep-lab \
+            --template-file main.bicep
