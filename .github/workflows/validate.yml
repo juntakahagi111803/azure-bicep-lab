@@ -35,4 +35,5 @@ jobs:
         run: |
           az deployment group what-if \
             --resource-group rg-bicep-lab \
-            --template-file main.bicep
+            --template-file main.bicep \
+            --parameters storageAccountName=sttakahagilab00001
