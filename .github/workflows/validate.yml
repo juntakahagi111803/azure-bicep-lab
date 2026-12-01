@@ -37,3 +37,10 @@ jobs:
             --resource-group rg-bicep-lab \
             --template-file main.bicep \
             --parameters storageAccountName=sttakahagilab00001
+
+      - name: Deploy
+        run: |
+          az deployment group create \
+            --resource-group rg-bicep-lab \
+            --template-file main.bicep \
+            --parameters storageAccountName=sttakahagilab00001
