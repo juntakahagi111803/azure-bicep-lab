@@ -35,10 +35,12 @@ jobs:
         run: |
           az deployment group what-if \
             --resource-group rg-bicep-lab \
-            --template-file main.bicep
-
+            --template-file main.bicep \
+            --parameters dev.bicepparam
+            
       - name: Deploy
         run: |
           az deployment group create \
             --resource-group rg-bicep-lab \
-            --template-file main.bicep
+            --template-file main.bicep \
+            --parameters dev.bicepparam
