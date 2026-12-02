@@ -44,4 +44,4 @@ jobs:
             --resource-group rg-bicep-lab \
             --template-file main.bicep \
             --parameters dev.bicepparam
-# 11
+# 111
