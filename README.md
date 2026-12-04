@@ -19,3 +19,17 @@ git push -u origin main
 git push origin main
 git commit -m "Readme.md更新"
 git log
+
+# ブランチ作成
+git switch -c feature/test
+
+# ブランチ切り替え削除
+git checkout main
+
+git fetch --prune
+
+git branch -r
+
+git branch -d feature/test
+
+git branch -D feature/test
